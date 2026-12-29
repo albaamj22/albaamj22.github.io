@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alba Martín · Administradora de sistemas</title>
+<meta name="description" content="Portfolio de Alba Martín, administradora de sistemas. Redes, servidores Windows y Linux, virtualización, GLPI y ciberseguridad.">
+<meta name="theme-color" content="#ff9cc2">
+<meta property="og:title" content="Alba Martín · Administradora de sistemas">
+<meta property="og:description" content="Redes, servidores, virtualización y soporte. Ahora también ciberseguridad.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://albaamj22.github.io/">
+<meta property="og:image" content="https://albaamj22.github.io/preview.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/dotgothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- Dibujos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="nube" viewBox="0 0 40 16" shape-rendering="crispEdges">
+    <path fill="#fff" d="M14 0h8v2h4v2h4v3h5v3h3v4H2v-4h3V7h5V4h2V2h2z"/>
+    <path fill="#d5e9fb" d="M2 12h36v2H2zM26 9h6v2h-6zM8 9h8v2H8z"/>
+  </symbol>
+  <symbol id="carpeta" viewBox="0 0 24 19" shape-rendering="crispEdges">
+    <path fill="#2b2350" d="M2 0h8v1h1v1h11v1h1v15h-1v1H2v-1H1V1h1z"/>
+    <path fill="var(--f2)" d="M2 1h8v2h12v3H2z"/>
+    <path fill="var(--f1)" d="M2 6h20v12H2z"/>
+    <path fill="#fff" d="M2 6h20v1H2zM2 7h1v10H2z"/>
+  </symbol>
+</svg>
+
+<header class="barra">
+  <a class="marca" href="#inicio">Alba Martín</a>
+  <nav aria-label="Secciones">
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#competencias">Competencias</a>
+    <a href="#formacion">Formación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <time id="reloj" aria-hidden="true"></time>
+</header>
+
+<main id="contenido">
+
+<section id="inicio" class="cielo">
+  <svg class="nube n1" aria-hidden="true"><use href="#nube"/></svg>
+  <svg class="nube n2" aria-hidden="true"><use href="#nube"/></svg>
+  <svg class="nube n3" aria-hidden="true"><use href="#nube"/></svg>
+  <svg class="nube n4" aria-hidden="true"><use href="#nube"/></svg>
+
+  <div class="ancho portada">
+    <div class="saludo">
+      <p class="cjk" aria-hidden="true"><span lang="ko">시스템 관리자</span></p>
+      <h1>Alba Martín</h1>
+      <p class="rol">Administradora de sistemas</p>
+      <p class="intro">Monto redes, cuido servidores y resuelvo lo que deja de funcionar. Ahora me estoy especializando en ciberseguridad.</p>
+      <p class="botones">
+        <a class="boton rosa" href="#proyectos">Ver proyectos</a>
+        <a class="boton" href="#contacto">Contactar</a>
+      </p>
+    </div>
+
+    <div class="equipo">
+      <div class="monitor">
+        <div class="pantalla">
+          <div id="salida" class="salida" role="log" aria-label="Terminal" tabindex="0"><p class="orden">whoami</p><p>alba · administradora de sistemas</p><p class="orden">ls</p><p>redes/  servidores/  soporte/  cafe.txt</p><p>Escribe «ayuda» o pulsa un botón ♥</p></div>
+          <form id="terminal" autocomplete="off">
+            <label for="orden">alba@pc:~$</label>
+            <input id="orden" name="orden" type="text" autocapitalize="none" spellcheck="false" maxlength="60" aria-label="Escribe un comando">
+          </form>
+        </div>
+        <div class="mandos">
+          <button type="button" data-orden="ayuda">ayuda</button>
+          <button type="button" data-orden="uptime">uptime</button>
+          <button type="button" data-orden="ping cafe">ping cafe</button>
+          <i aria-hidden="true"></i>
+        </div>
+      </div>
+      <div class="pie" aria-hidden="true"></div>
+      <div class="teclado" aria-hidden="true"></div>
+      <div class="cafe" data-pixel="cafe" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre-mi" class="cuadros">
+  <div class="ancho">
+    <h2>Sobre mí <span aria-hidden="true"><span lang="ko">자기소개</span></span></h2>
+    <div class="ventana perfil">
+      <div class="titulo"><span>alba.txt</span><i aria-hidden="true"></i></div>
+      <div class="dentro">
+        <div class="texto">
+          <p class="grande">Las redes y la informática son mi profesión, y también lo que me apetece seguir aprendiendo cada día.</p>
+          <p>Trabajo como SysAdmin en Hortofrutícola Costa de Almería: doy soporte a los empleados, mantengo los equipos y participo en la implantación de software en sus centros industriales.</p>
+          <p>Mi objetivo es especializarme en redes y administración de sistemas. Estoy abierta a retos que me permitan crecer y colaborar en proyectos reales.</p>
+        </div>
+        <dl class="ficha">
+          <div><dt>Ahora</dt><dd>SysAdmin</dd></div>
+          <div><dt>Estudiando</dt><dd>Ciberseguridad</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia" class="mantequilla">
+  <div class="ancho">
+    <h2>Experiencia <span aria-hidden="true"><span lang="ko">경력</span></span></h2>
+    <div class="trabajos">
+      <article class="ventana actual">
+        <div class="titulo"><span>Junio de 2026 – actualidad</span><i aria-hidden="true"></i></div>
+        <div class="dentro">
+          <h3>SysAdmin</h3>
+          <p class="lugar">Hortofrutícola Costa de Almería, S.L.</p>
+          <ul>
+            <li><b>Implantación de software.</b> Colaboré en la puesta en marcha de un ERP y de aplicaciones propias en los centros industriales de la empresa.</li>
+            <li><b>Incidencias.</b> Diagnostico y soluciono los problemas informáticos del día a día.</li>
+            <li><b>Atención al usuario.</b> Atiendo consultas y peticiones de los empleados sobre sus equipos y programas.</li>
+            <li><b>Equipos.</b> Monto, pongo a punto y reparo los ordenadores.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="ventana">
+        <div class="titulo"><span>Febrero – mayo de 2026</span><i aria-hidden="true"></i></div>
+        <div class="dentro">
+          <h3>SysAdmin, en prácticas</h3>
+          <p class="lugar">Hortofrutícola Costa de Almería, S.L.</p>
+          <ul>
+            <li><b>GLPI en producción.</b> Investigué y probé la plataforma, y ayudé a desplegarla con Docker.</li>
+            <li><b>Zabbix y Grafana.</b> Hice pruebas de supervisión de sistemas y visualización de métricas.</li>
+            <li><b>Soporte.</b> Resolví incidencias, atendí a usuarios y reparé equipos.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="ventana">
+        <div class="titulo"><span>Mayo – junio de 2025</span><i aria-hidden="true"></i></div>
+        <div class="dentro">
+          <h3>SysAdmin, en prácticas</h3>
+          <p class="lugar">Hortofrutícola Costa de Almería, S.L. · Roquetas de Mar</p>
+          <p>Apoyo en la gestión y el mantenimiento de las redes, los sistemas y las bases de datos de la empresa.</p>
+        </div>
+      </article>
+      <article class="ventana">
+        <div class="titulo"><span>Marzo – junio de 2023</span><i aria-hidden="true"></i></div>
+        <div class="dentro">
+          <h3>Técnica informática</h3>
+          <p class="lugar">Conservatorio Profesional de Música de El Ejido</p>
+          <ul>
+            <li><b>Red local.</b> Resolví problemas de conectividad en Windows, Mac, impresoras y móviles.</li>
+            <li><b>Equipos.</b> Reparé averías e instalé y actualicé sistemas operativos.</li>
+            <li><b>Página web.</b> Mantuve el sitio del centro y sus contenidos.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" class="noche">
+  <div class="ancho">
+    <h2>Proyectos <span aria-hidden="true"><span lang="ko">작품</span></span></h2>
+    <div class="discos">
+      <article class="disco d2">
+        <div class="obi" aria-hidden="true"><span lang="ko">네트워크</span></div>
+        <div class="portadilla" data-pixel="coche" aria-hidden="true"></div>
+        <div class="info">
+          <h3>Carvex</h3>
+          <p>Un garaje virtual para particulares. Cada usuario guarda sus vehículos y lleva el control de mantenimiento, gastos, notas y tareas, con recordatorios de revisiones e ITV. Lo he hecho yo sola de principio a fin.</p>
+          <p class="etiquetas"><span>Docker</span><span>MariaDB</span><span>Nginx</span><span>Tailscale</span><span>HTML</span><span>Tailwind</span></p>
+          <a href="https://dogeserver.tail160f91.ts.net/">Visitar Carvex</a>
+        </div>
+      </article>
+      <article class="disco d1">
+        <div class="obi" aria-hidden="true"><span lang="ko">시스템</span></div>
+        <div class="portadilla" data-pixel="llave" aria-hidden="true"></div>
+        <div class="info">
+          <h3>Plugin de contraseñas para GLPI</h3>
+          <p>Añade al menú de GLPI un acceso directo al gestor de contraseñas de la empresa. Comprueba la sesión, respeta los permisos y lo abre en otra pestaña.</p>
+          <p class="etiquetas"><span>PHP</span><span>JavaScript</span><span>GLPI 10–12</span></p>
+          <a href="https://github.com/albaamj22/GLPI-pluggin-password-manager">Ver el plugin en GitHub</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="competencias" class="menta">
+  <div class="ancho">
+    <h2>Competencias <span aria-hidden="true"><span lang="ko">기술</span></span></h2>
+    <div class="carpetas">
+      <article style="--f1:#ff9cc2;--f2:#ffc9de"><svg aria-hidden="true"><use href="#carpeta"/></svg><div><h3>Redes</h3><p>Diseño de LAN, routing y switching, VLAN, cableado estructurado, TCP/IP, DNS, DHCP y NAT</p></div></article>
+      <article style="--f1:#7fbdf2;--f2:#b9dcfa"><svg aria-hidden="true"><use href="#carpeta"/></svg><div><h3>Servidores</h3><p>Windows Server, Active Directory, GPO, Debian, Ubuntu Server, CentOS y Apache</p></div></article>
+      <article style="--f1:#ffd84f;--f2:#ffeb9c"><svg aria-hidden="true"><use href="#carpeta"/></svg><div><h3>Virtualización</h3><p>VMware, Hyper-V, VirtualBox, Docker y almacenamiento NAS y SAN</p></div></article>
+      <article style="--f1:#ff8f7a;--f2:#ffc2b5"><svg aria-hidden="true"><use href="#carpeta"/></svg><div><h3>Soporte y monitorización</h3><p>GLPI, atención al usuario, montaje y reparación de equipos, y pruebas con Zabbix y Grafana</p></div></article>
+      <article style="--f1:#a99be8;--f2:#d0c8f7"><svg aria-hidden="true"><use href="#carpeta"/></svg><div><h3>Seguridad</h3><p>Hardening, permisos y políticas, configuración básica de firewalls y segmentación de red</p></div></article>
+      <article style="--f1:#ff9cc2;--f2:#ffc9de"><svg aria-hidden="true"><use href="#carpeta"/></svg><div><h3>Datos y código</h3><p>SQL Server, Oracle, MariaDB, PHP, Bash y PowerShell</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="formacion" class="cuadros azul">
+  <div class="ancho">
+    <h2>Formación <span aria-hidden="true"><span lang="ko">학력</span></span></h2>
+    <ol class="cursos">
+      <li class="encurso"><p class="fecha">2026 – 2027 <b>En curso</b></p><h3>Ciberseguridad en entornos de las tecnologías de la información</h3><p>IES Aguadulce</p></li>
+      <li><p class="fecha">2024 – 2026</p><h3>Administración de Sistemas Informáticos en Red</h3><p>Grado superior · IES Al-Ándalus</p></li>
+      <li><p class="fecha">2023 – 2024</p><h3>Desarrollo de Aplicaciones Web</h3><p>Primer curso del grado superior · IES Murgi</p></li>
+      <li><p class="fecha">2021 – 2023</p><h3>Sistemas Microinformáticos y Redes</h3><p>Grado medio · IES Sierra de Gádor</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contacto" class="cielo rosado">
+  <svg class="nube n1" aria-hidden="true"><use href="#nube"/></svg>
+  <svg class="nube n3" aria-hidden="true"><use href="#nube"/></svg>
+  <div class="ancho">
+    <div class="ventana mensaje">
+      <div class="titulo"><span>Mensaje nuevo</span><i aria-hidden="true"></i></div>
+      <div class="dentro">
+        <h2>¿Hablamos?</h2>
+        <p>Escríbeme por LinkedIn si tienes un proyecto, una vacante o una red que no hace ping.</p>
+        <p class="botones">
+          <a class="boton rosa" href="https://www.linkedin.com/in/alba-mart%C3%ADn-juan-b1595a286/">LinkedIn</a>
+          <a class="boton" href="https://github.com/albaamj22">GitHub</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><p>Alba Martín</p></footer>
+<script src="script.js?v=4"></script>
+</body>
+</html>
